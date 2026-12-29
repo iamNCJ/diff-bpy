@@ -101,7 +101,7 @@ With the Blender extra installed, run `python -m pytest -q` for the full suite. 
 
 ## 📄 License
 
-diff-bpy is distributed under the [GNU Affero General Public License v3.0](LICENSE).
+diff-bpy is distributed under the [GNU Affero General Public License v3.0](LICENSE). The [third-party notices](THIRD_PARTY_NOTICES.md) list upstream Blender and Cycles sources, copyright holders and license texts.
 
 <a id="citation"></a>
 

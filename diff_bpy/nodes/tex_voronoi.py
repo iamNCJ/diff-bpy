@@ -1,3 +1,8 @@
+# Adapted for PyTorch by the diff-bpy authors from Blender shader code and data.
+# Cycles portions copyright 2011-2022 Blender Foundation (Apache-2.0).
+# Voronoi portions copyright (c) 2013 Inigo Quilez (MIT).
+# See THIRD_PARTY_NOTICES.md and LICENSES/ for upstream notices and terms.
+
 """Voronoi Texture node (``ShaderNodeTexVoronoi``).
 
 Reproduces Blender 5.0's procedural Voronoi (Worley) texture (EEVEE / Cycles) in

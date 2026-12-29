@@ -1,3 +1,6 @@
+# Adapted for PyTorch by the diff-bpy authors from Blender shader code and data.
+# See THIRD_PARTY_NOTICES.md and LICENSES/ for upstream notices and terms.
+
 """Wavelength shader node (``ShaderNodeWavelength``).
 
 Maps a visible-light *wavelength* (nanometres, nominally 380-780) to a linear

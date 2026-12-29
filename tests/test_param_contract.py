@@ -39,7 +39,7 @@ def test_axis_input_shapes_and_dtype():
     assert c.shape == (3,) and c.dtype == torch.float64 and c.requires_grad
 
 
-# === Task 2: escape-hatch tables and the single-axis exerciser ===
+# === escape-hatch tables and the single-axis exerciser ===
 from diff_bpy.schema import load_specs
 
 
@@ -120,7 +120,7 @@ def test_skip_table_keys_exist_in_inventory():
         assert key in known, f"SKIP key {key} not in inventory"
 
 
-# === Task 3: parametrized validity contract over the whole inventory ===
+# === parametrized validity contract over the whole inventory ===
 import pytest
 
 
@@ -132,7 +132,7 @@ def _validity_cases():
             if (bl, rec["identifier"]) in pc.SKIP:
                 continue
             if rec["kind"] == "extracted-param":
-                continue  # exercised separately in Task 5
+                continue  # covered by the extracted-parameter tests
             for i, sample in enumerate(pc.axis_samples(rec)):
                 cases.append(pytest.param(bl, rec["identifier"], i,
                                           id=f"{bl}-{rec['identifier']}-{i}"))
@@ -149,7 +149,7 @@ def test_axis_validity(bl_idname, identifier, sample_idx):
     pc.exercise_axis(bl_idname, spec, rec, sample)
 
 
-# === Task 4: connectivity + numeric gradcheck for differentiable axes ===
+# === connectivity + numeric gradcheck for differentiable axes ===
 
 def _grad_cases():
     cases = []
@@ -161,7 +161,7 @@ def _grad_cases():
             if not rec["differentiable"]:
                 continue
             if rec["kind"] == "extracted-param":
-                continue  # Task 5
+                continue  # covered by the extracted-parameter tests
             cases.append(pytest.param(bl, rec["identifier"],
                                       id=f"{bl}-{rec['identifier']}"))
     return cases
@@ -201,7 +201,7 @@ def test_wave_detail_axes_are_live_contract_axes():
         assert pc.numeric_gradcheck("ShaderNodeTexWave", spec, rec)
 
 
-# === Task 5: extracted-param exercise (ColorRamp + curves) ===
+# === extracted-param exercise (ColorRamp + curves) ===
 
 @pytest.mark.parametrize("bl_idname", [
     "ShaderNodeValToRGB", "ShaderNodeFloatCurve",
@@ -218,7 +218,7 @@ def test_extracted_param_exercise_and_grad(bl_idname):
         pc._exercise_extracted(bl_idname, spec, rec, fn)  # validity, must not raise
 
 
-# === Task 6: contract status + Contract column in param_coverage.md ===
+# === contract status + Contract column in param_coverage.md ===
 
 def test_axis_status_strings():
     spec = load_specs()["ShaderNodeGamma"]

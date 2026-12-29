@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77.0.3"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,6 +7,7 @@ name = "diff-bpy"
 version = "0.0.1"
 description = "Differentiable Blender shaders: trace a bpy shader graph, run a PyTorch forward aligned to EEVEE, and optimize node parameters with autograd."
 readme = "README.md"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md", "LICENSES/*.txt"]
 requires-python = ">=3.11"
 dependencies = ["torch>=2.6", "numpy"]
 

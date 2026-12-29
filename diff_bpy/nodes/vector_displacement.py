@@ -1,3 +1,7 @@
+# Adapted for PyTorch by the diff-bpy authors from Blender shader code and data.
+# Cycles portions copyright 2011-2022 Blender Foundation (Apache-2.0).
+# See THIRD_PARTY_NOTICES.md and LICENSES/ for upstream notices and terms.
+
 """Vector Displacement node (``ShaderNodeVectorDisplacement``).
 
 Maps a per-pixel displacement vector (typically read from a vector-displacement

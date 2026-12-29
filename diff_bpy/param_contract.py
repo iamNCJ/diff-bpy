@@ -68,7 +68,6 @@ def _stub_closure() -> Closure:
 # === escape-hatch tables ===
 
 # Sockets that only become active under a specific non-default prop config.
-# Verify enum value names against spec.props during TDD (Task 3).
 ACTIVATION: dict[str, dict[str, dict[str, Any]]] = {
     'ShaderNodeMix': {
         'A_Vector': {'data_type': 'VECTOR'},
@@ -194,7 +193,7 @@ SKIP: dict[tuple[str, str], str] = {
 def axis_samples(record: dict) -> list[Any]:
     """The list of sample values to exercise for one inventory record."""
     if record["kind"] == "extracted-param":
-        return ["__extracted__"]            # handled by _exercise_extracted (Task 5)
+        return ["__extracted__"]            # handled by _exercise_extracted
     if record["type"] == "shader":
         return ["__stub__", None]           # linked-closure / default-closure
     if record["type"] == "other":
@@ -248,7 +247,7 @@ def exercise_axis(bl_idname: str, spec, record: dict, sample: Any) -> None:
 
 # Differentiable axes whose forward is piecewise-constant at default props OR
 # downcasts the leaf to float32 (values.as_channels), so a numeric gradcheck is
-# not meaningful. Connectivity is still asserted. Filled via TDD below.
+# not meaningful. Connectivity is still asserted.
 GRADCHECK_SKIP: dict[tuple[str, str], str] = {
     ('ShaderNodeBackground', 'Color'):
         'input routed through values.to_vec3 -> values.as_channels (float32 downcast at values.py:24-25); connectivity verified, numeric correctness covered by alignment tests. Gradcheck numerical Jacobian ~1.0133 vs analytical 1.0 is the float32-downcast rounding signature, not a real gradient error.',

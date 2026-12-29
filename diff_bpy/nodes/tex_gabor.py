@@ -1,3 +1,6 @@
+# Adapted for PyTorch by the diff-bpy authors from Blender shader code and data.
+# See THIRD_PARTY_NOTICES.md and LICENSES/ for upstream notices and terms.
+
 """Gabor texture node (``ShaderNodeTexGabor``).
 
 Implements Blender 5.0's procedural Gabor-noise texture (EEVEE / Cycles), in

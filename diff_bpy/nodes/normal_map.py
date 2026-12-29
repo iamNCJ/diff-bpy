@@ -1,3 +1,6 @@
+# Adapted for PyTorch by the diff-bpy authors from Blender shader code and data.
+# See THIRD_PARTY_NOTICES.md and LICENSES/ for upstream notices and terms.
+
 """Normal Map node (``ShaderNodeNormalMap``).
 
 Decodes a normal-map texture into a perturbed shading normal, in one of five

@@ -1,3 +1,6 @@
+# Adapted for PyTorch by the diff-bpy authors from Blender shader code and data.
+# See THIRD_PARTY_NOTICES.md and LICENSES/ for upstream notices and terms.
+
 """Gradient texture node (``ShaderNodeTexGradient``).
 
 Analytic procedural texture. The output is a single scalar ``fac`` computed from

@@ -442,7 +442,7 @@ def test_hue_delta_boundary_values():
 # below were captured from bpy 5.2.0 ColorRamp.evaluate().
 # ---------------------------------------------------------------------------
 
-# The audit_st_marble_038 idiom: five elements.new() calls between the two
+# Make five elements.new() calls between the two
 # default stops, then `elements[1].position = 0.62` reassigns what is by then
 # the 0.435 stop; the stored order becomes [0.30, 0.62, 0.465, 0.49, 0.508,
 # 0.535, 1.0]. Index-order evaluation makes the bright stops at 0.49/0.508

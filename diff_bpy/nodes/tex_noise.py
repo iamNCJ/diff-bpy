@@ -1,3 +1,9 @@
+# Adapted for PyTorch by the diff-bpy authors from Blender shader code and data.
+# Cycles portions copyright 2011-2022 Blender Foundation (Apache-2.0).
+# Noise portions copyright 2009-2010 Sony Pictures Imageworks Inc., et al.
+# All Rights Reserved. (BSD-3-Clause)
+# See THIRD_PARTY_NOTICES.md and LICENSES/ for upstream notices and terms.
+
 """Noise Texture node (``ShaderNodeTexNoise``).
 
 Reproduces Blender 5.0's procedural Perlin-noise texture (EEVEE / Cycles),

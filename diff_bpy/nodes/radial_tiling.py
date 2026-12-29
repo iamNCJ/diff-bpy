@@ -1,3 +1,7 @@
+# Adapted for PyTorch by the diff-bpy authors from Blender shader code and data.
+# Cycles portions copyright 2024-2025 Blender Authors (Apache-2.0).
+# See THIRD_PARTY_NOTICES.md and LICENSES/ for upstream notices and terms.
+
 """Radial Tiling node (``ShaderNodeRadialTiling``).
 
 A direct, vectorised port of Blender 5.0's shared rounded-polygon implementation

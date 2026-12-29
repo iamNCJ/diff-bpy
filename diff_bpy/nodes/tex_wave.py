@@ -1,3 +1,9 @@
+# Adapted for PyTorch by the diff-bpy authors from Blender shader code and data.
+# Cycles portions copyright 2011-2022 Blender Foundation (Apache-2.0).
+# Noise portions copyright 2009-2010 Sony Pictures Imageworks Inc., et al.
+# All Rights Reserved. (BSD-3-Clause)
+# See THIRD_PARTY_NOTICES.md and LICENSES/ for upstream notices and terms.
+
 """Wave texture node (``ShaderNodeTexWave``).
 
 Implements Blender 5.0 EEVEE/Cycles semantics for the Wave texture. The pattern
@@ -35,7 +41,7 @@ _UINT32 = 0xFFFFFFFF
 
 
 # --------------------------------------------------------------------------- #
-# Perlin noise -- ported from Cycles intern/cycles/kernel/svm/{noise,hash}.h.
+# Perlin noise -- ported from Cycles intern/cycles/kernel/svm/noise.h and intern/cycles/util/hash.h.
 # All hashing is unsigned 32-bit; we carry int64 tensors masked to 32 bits.
 # --------------------------------------------------------------------------- #
 def _rot(x: torch.Tensor, k: int) -> torch.Tensor:
