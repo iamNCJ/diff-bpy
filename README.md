@@ -1,4 +1,6 @@
-# diff-bpy
+<h1 align="center">
+  <img src="assets/diff-bpy.svg" width="100%" alt="diff-bpy — Differentiable Blender shaders in PyTorch. A shader graph produces a blue stone material, and gradients flow back to the node parameters.">
+</h1>
 
 **Fit Blender shader parameters with PyTorch and write the results back to the original material.** diff-bpy traces a Blender shader graph into a fixed computational graph, evaluates it on a plane, and exposes continuous controls to PyTorch autograd. You choose the loss and optimizer. The result can be an updated Blender node tree or an edited Python shader.
 
