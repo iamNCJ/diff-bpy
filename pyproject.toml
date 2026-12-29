@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "diff-bpy"
+version = "0.0.1"
+description = "Differentiable Blender shaders: trace a bpy shader graph, run a PyTorch forward aligned to EEVEE, and optimize node parameters with autograd."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["torch>=2.6", "numpy"]
+
+[project.optional-dependencies]
+# bpy is only needed for schema probing, tracing, and rendering ground-truth.
+# The core (ir/nodes/engine/render/params) runs without it.
+# bpy 5.2.x ships cp313 wheels only, so the bpy extra needs Python 3.13.
+bpy = ["bpy==5.2.0"]
+dev = ["pytest", "Pillow"]
+
+[project.urls]
+Repository = "https://github.com/iamNCJ/diff-bpy"
+
+[tool.setuptools.packages.find]
+include = ["diff_bpy*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+  "bpy: marks tests that require the bpy module (Blender 5.2 / EEVEE)",
+]
