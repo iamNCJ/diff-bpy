@@ -112,7 +112,7 @@ If you use diff-bpy in your research, please cite the [MatDuet paper](https://op
 ```bibtex
 @inproceedings{zeng2027matduet,
   title     = {{MatDuet}: Agentic Procedural Material Extraction from Generative Video Models},
-  author    = {Zeng, Chong and Yang, Xuanda and Zhang, Lvmin and Hasan, Milos and Agrawala, Maneesh},
+  author    = {Zeng, Chong and Yang, Xuanda and Zhang, Lvmin and Ha{\v{s}}an, Milo{\v{s}} and Agrawala, Maneesh},
   booktitle = {International Conference on Learning Representations},
   year      = {2027},
   url       = {https://openreview.net/forum?id=eLvp9bvgj8}
