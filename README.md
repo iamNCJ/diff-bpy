@@ -2,7 +2,7 @@
 
 **Fit Blender shader parameters with PyTorch and write the results back to the original material.** diff-bpy traces a Blender shader graph into a fixed computational graph, evaluates it on a plane, and exposes continuous controls to PyTorch autograd. You choose the loss and optimizer. The result can be an updated Blender node tree or an edited Python shader.
 
-[Supported nodes](docs/coverage.md) · [Visual comparisons](docs/node_gallery.md) · [Architecture](docs/architecture.md) · [Parameter coverage](docs/param_coverage.md)
+[Supported nodes](docs/coverage.md) · [Visual comparisons](docs/node_gallery.md) · [Architecture](docs/architecture.md) · [Parameter coverage](docs/param_coverage.md) · [BibTeX](#citation)
 
 ## 📦 Installation
 
@@ -100,3 +100,19 @@ With the Blender extra installed, run `python -m pytest -q` for the full suite. 
 ## 📄 License
 
 diff-bpy is distributed under the [GNU Affero General Public License v3.0](LICENSE).
+
+<a id="citation"></a>
+
+## 📚 Citation
+
+If you use diff-bpy in your research, please cite the [MatDuet paper](https://openreview.net/forum?id=eLvp9bvgj8) (ICLR 2027).
+
+```bibtex
+@inproceedings{zeng2027matduet,
+  title     = {{MatDuet}: Agentic Procedural Material Extraction from Generative Video Models},
+  author    = {Zeng, Chong and Yang, Xuanda and Zhang, Lvmin and Hasan, Milos and Agrawala, Maneesh},
+  booktitle = {International Conference on Learning Representations},
+  year      = {2027},
+  url       = {https://openreview.net/forum?id=eLvp9bvgj8}
+}
+```
