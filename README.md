@@ -107,7 +107,7 @@ diff-bpy is distributed under the [GNU Affero General Public License v3.0](LICEN
 
 ## 📚 Citation
 
-If you use diff-bpy in your research, please cite the [MatDuet paper](https://arxiv.org/abs/2612.49288) ([ICLR 2027](https://openreview.net/forum?id=eLvp9bvgj8)).
+If you use diff-bpy in your research, please cite the [MatDuet paper](https://arxiv.org/abs/2612.49288) (ICLR 2027).
 
 ```bibtex
 @inproceedings{zeng2027matduet,
@@ -117,6 +117,6 @@ If you use diff-bpy in your research, please cite the [MatDuet paper](https://ar
   year      = {2027},
   eprint    = {2612.49288},
   archivePrefix = {arXiv},
-  url       = {https://openreview.net/forum?id=eLvp9bvgj8}
+  url       = {https://arxiv.org/abs/2612.49288}
 }
 ```
